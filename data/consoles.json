@@ -1,0 +1,41 @@
+{
+  "consoles": [
+    {
+      "id": 1,
+      "name": "Nintendo 3DS",
+      "year": "2011",
+      "image": "images/3ds.png",
+      "description": "Consola portátil con pantalla estereoscópica 3D sin necesidad de gafas. Incluye cámara 3D y retrocompatibilidad con juegos de DS.",
+      "specs": ["Pantalla 3D", "StreetPass", "Cámara dual", "Wi-Fi"]
+    },
+    {
+      "id": 2,
+      "name": "Nintendo Switch",
+      "year": "2017",
+      "image": "images/switch.png",
+      "description": "Consola híbrida que funciona como portátil y de sobremesa. Revolucionó el gaming con su versatilidad y los Joy-Con desmontables.",
+      "specs": ["Híbrida", "Joy-Con", "1080p dock", "Multijugador local"]
+    },
+    {
+      "id": 3,
+      "name": "PlayStation Vita",
+      "year": "2011",
+      "image": "images/psvita.png",
+      "description": "Potente consola portátil de Sony con pantalla OLED táctil y panel táctil trasero. Compatible con juegos de PSP y PS1.",
+      "specs": ["Pantalla OLED", "Touch trasero", "Remote Play", "PSN"]
+    },
+    {
+      "id": 4,
+      "name": "Steam Deck",
+      "year": "2022",
+      "image": "images/steamdeck.png",
+      "description": "PC portátil de gaming desarrollada por Valve. Ejecuta toda la biblioteca de Steam y otros launchers de PC.",
+      "specs": ["AMD APU", "SteamOS", "Dock compatible", "1280x800"]
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdate": "2025-10-19",
+    "totalConsoles": 4
+  }
+}

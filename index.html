@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#E60012">
+    <meta name="description" content="Catálogo de consolas portátiles retro y modernas">
+    <title>RetroGames - Catálogo de Consolas</title>
+
+    <!-- Manifest para PWA -->
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Íconos -->
+    <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- APP SHELL: Header con menú lateral -->
+    <header class="header">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            ☰
+        </button>
+        <h1 class="header-title">🎮 RetroGames</h1>
+        <div class="connection-status" id="connectionStatus">
+            <span class="status-indicator online">●</span>
+        </div>
+    </header>
+
+    <!-- APP SHELL: Menú lateral -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Menú</h2>
+            <button class="close-btn" id="closeMenu" aria-label="Cerrar menú">✕</button>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#" data-view="home" class="nav-link active">🏠 Inicio</a></li>
+            <li><a href="#" data-view="catalog" class="nav-link">📱 Catálogo</a></li>
+            <li><a href="#" data-view="about" class="nav-link">ℹ️ Acerca de</a></li>
+        </ul>
+    </nav>
+
+    <!-- Overlay para cerrar menú en móvil -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- APP SHELL: Contenido principal (dinámico) -->
+    <main class="main-content" id="mainContent">
+        <!-- Vista Home (por defecto) -->
+        <section id="homeView" class="view active">
+            <div class="hero">
+                <h2>Bienvenido al Catálogo RetroGames</h2>
+                <p>Explora las mejores consolas portátiles de todos los tiempos</p>
+                <button class="cta-button" onclick="loadView('catalog')">
+                    Ver Catálogo →
+                </button>
+            </div>
+
+            <div class="features">
+                <div class="feature-card">
+                    <span class="feature-icon">📱</span>
+                    <h3>Catálogo Completo</h3>
+                    <p>Nuevas consolas</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">⚡</span>
+                    <h3>Entregas 24/7</h3>
+                    <p>Recibe tu paquete al día siguiente</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🎨</span>
+                    <h3>Distintos colores</h3>
+                    <p>Uno para cada usuario</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vista Catálogo (cargada dinámicamente) -->
+        <section id="catalogView" class="view">
+            <h2 class="section-title">Catálogo de Consolas</h2>
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Cargando consolas...</p>
+            </div>
+            <div id="consolesContainer" class="consoles-grid">
+                <!-- Contenido dinámico cargado desde consoles.json -->
+            </div>
+        </section>
+
+        <!-- Vista Acerca de -->
+        <section id="aboutView" class="view">
+            <div class="about-content">
+                <h2>Acerca de RetroGames</h2>
+                <p>Esta es una Progressive Web App desarrollada como ejemplo de implementación de App Shell.</p>
+
+                <h3>Características Técnicas:</h3>
+                <ul class="features-list">
+                    <li>✅ <strong>App Shell Architecture:</strong> Estructura base en caché para carga instantánea</li>
+                    <li>✅ <strong>Service Worker:</strong> Caché y funcionamiento offline</li>
+                    <li>✅ <strong>Manifest.json:</strong> Instalable como app nativa</li>
+                    <li>✅ <strong>Contenido Dinámico:</strong> Datos dinámicos JSON</li>
+                    <li>✅ <strong>Diseño Responsivo:</strong> Adaptable a diferentes pantallas</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <h3>Tecnologías:</h3>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript ES6</span>
+                        <span class="tag">Service Workers</span>
+                        <span class="tag">PWA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- APP SHELL: Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 RetroGames PWA | B-S-C</p>
+        <p class="footer-links">
+            <a href="#" onclick="loadView('about')">Acerca de</a>
+        </p>
+    </footer>
+
+    <!-- Script principal -->
+    <script src="app.js"></script>
+</body>
+
+</html>
